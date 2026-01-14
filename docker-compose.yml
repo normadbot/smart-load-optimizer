@@ -1,0 +1,8 @@
+services:
+  optimizer-service:
+    build: .
+    ports:
+      - "8080:8080"
+    restart: always
+    environment:
+      - JAVA_TOOL_OPTIONS=-XX:+UseG1GC -XX:MaxRAMPercentage=75.0
